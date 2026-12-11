@@ -13,7 +13,7 @@ Charmed Feast bundle adds a fully integrated feature store to that deployment.
 Requirements
 ------------
 
-- Ubuntu 22.04 or later.
+- Ubuntu 22.04 LTS or later.
 - A host machine with at least:
 
   - 4-core CPU processor.
